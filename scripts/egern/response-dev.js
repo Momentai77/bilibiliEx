@@ -966,7 +966,7 @@ const MORE_EX_TEMPLATE = {
 	id: 129515498,
 	title: "bilibiliEx",
 	uri: "bilibili://web/general?url=https%3A%2F%2Fapp.bilibili.com%2FbilibiliEx%2F",
-	icon: "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/icon/setting.png",
+	icon: "https://raw.githubusercontent.com/Momentai77/bilibiliEx/main/icon/setting.png",
 	common_op_item: {},
 };
 

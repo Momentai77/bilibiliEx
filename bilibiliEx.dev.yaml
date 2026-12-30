@@ -2,7 +2,7 @@ name: bilibiliEx dev
 description: bilibiliEx！by nekosayax
 author: nekosayax
 homepage: https://github.com/nekosayax/bilibiliEx
-icon: https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/icon/bilibili.png
+icon: https://raw.githubusercontent.com/Momentai77/bilibiliEx/main/icon/bilibili.png
 
 compat_arguments:
   过滤推荐页视频流: 'true'
@@ -238,15 +238,15 @@ scriptings:
   - http_request:
       name: bilibili-teenagers
       match: '^https:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.interface\.v1\.Teenagers\/ModeStatus$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
   - http_request:
       name: bilibili-play-pause
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.viewunite\.v1\.View\/PlayPause$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
   - http_response:
       name: bilibili-view
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.(view\.v1\.View\/(View|TFInfo|RelatesFeed|PlayerRelates|ViewProgress)|viewunite\.v1\.View\/(View|RelatesFeed|AIRelateAsync|ViewProgress)|playerunite\.v1\.Player\/PlayViewUnite)$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
@@ -258,7 +258,7 @@ scriptings:
   - http_response:
       name: bilibili-dynamic
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.dynamic\.v2\.Dynamic\/Dyn(All|Video)(Personal)?$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
@@ -271,7 +271,7 @@ scriptings:
   - http_response:
       name: bilibili-history
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.interface\.v1\.History\/CursorV2$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
@@ -281,7 +281,7 @@ scriptings:
   - http_response:
       name: bilibili-popular
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.show\.v1\.Popular\/Index$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
@@ -291,7 +291,7 @@ scriptings:
   - http_response:
       name: bilibili-playurl
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.playurl\.v1\.PlayURL\/PlayView$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
@@ -301,7 +301,7 @@ scriptings:
   - http_response:
       name: bilibili-search
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.polymer\.app\.search\.v1\.Search\/SearchAll$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
@@ -313,7 +313,7 @@ scriptings:
   - http_response:
       name: bilibili-dm
       match: '^https:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.community\.service\.dm\.v1\.DM\/(DmView|DmSegMobile)$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
@@ -324,34 +324,34 @@ scriptings:
   - http_response:
       name: bilibili-reply
       match: '^https:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.main\.community\.reply\.v1\.Reply\/(MainList|DetailList|ReplyInfo)$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
   - http_response:
       name: bilibili-reply-editor
       match: '^https:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.main\.community\.reply\.v2\.Reply\/SubjectDescription$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
   - http_response:
       name: bilibili-pgc-playurl
       match: '^https:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.pgc\.gateway\.player\.v2\.PlayURL\/PlayView$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       binary_body: true
       max_size: 0
   - http_response:
       name: bilibili-tab
       match: '^https?:\/\/app\.bili(bili\.com|api\.(net|com))\/x\/resource\/show\/tab\/v2\?'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       max_size: 0
   - http_response:
       name: bilibili-mine
       match: '^https?:\/\/app\.bili(bili\.com|api\.(net|com))\/x\/v2\/account\/mine(\/ipad)?\?'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       max_size: 0
       env:
@@ -360,7 +360,7 @@ scriptings:
   - http_response:
       name: bilibili-search-square
       match: '^https?:\/\/app\.bili(bili\.com|api\.(net|com))\/x\/v2\/search\/square(\?|$)'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       max_size: 0
       env:
@@ -369,13 +369,13 @@ scriptings:
   - http_request:
       name: bilibili-search-words-req
       match: '^(https:\/\/(grpc\.biliapi\.net|app\.biliapi\.net|app\.bilibili\.com|app\.biliapi\.com)\/bilibili\.app\.interface\.v1\.Search\/DefaultWords$|https?:\/\/api\.vc\.bilibili\.com\/search_svr\/v\d+\/Search\/recommend_words(\?|$))'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
       env:
         hideSearchDefaultWords: "{{{隐藏搜索框热词}}}"
   - http_response:
       name: bilibili-live-feed
       match: '^https?:\/\/api\.live\.bili(bili\.com|api\.net)\/xlive\/app-interface\/v2\/index\/feed(\?|$)'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       max_size: 0
       env:
@@ -383,13 +383,13 @@ scriptings:
   - http_request:
       name: bilibili-live-quality-req
       match: '^https?:\/\/api\.live\.bili(bili\.com|api\.net)\/xlive\/app-room\/v2\/index\/getRoomPlayInfo(\?|$)'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
       env:
         liveHighestQuality: "{{{直播强制最高画质}}}"
   - http_response:
       name: bilibili-feed
       match: '^https?:\/\/app\.bili(bili\.com|api\.(net|com))\/x\/v2\/feed\/index(\/story)?(\?|$)'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       max_size: 0
       env:
@@ -400,13 +400,13 @@ scriptings:
   - http_request:
       name: bilibili-view-end-req
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.viewunite\.v1\.View\/ViewEndPage$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
       env:
         hideViewEndPage: "{{{隐藏播放结束页广告}}}"
   - http_response:
       name: bilibili-topic
       match: '^https?:\/\/api\.vc\.bilibili\.com\/topic_svr\/v1\/topic_svr(\?|$)'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       max_size: 0
       env:
@@ -414,7 +414,7 @@ scriptings:
   - http_response:
       name: bilibili-uplist
       match: '^https?:\/\/api\.vc\.bilibili\.com\/dynamic_svr\/v1\/dynamic_svr\/mix_uplist(\?|$)'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/response-dev.js
       body_required: true
       max_size: 0
       env:
@@ -423,7 +423,7 @@ scriptings:
   - http_request:
       name: bilibili-view-progress-req
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.app\.(view\.v1|viewunite\.v1)\.View\/ViewProgress$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
       timeout: 10
       body_required: true
       binary_body: true
@@ -436,7 +436,7 @@ scriptings:
   - http_request:
       name: bilibili-dm-seg-req
       match: '^https?:\/\/(grpc|app)\.bili(bili\.com|api\.(net|com))\/bilibili\.community\.service\.dm\.v1\.DM\/DmSegMobile$'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/request-dev.js
       timeout: 10
       body_required: true
       binary_body: true
@@ -448,7 +448,7 @@ scriptings:
   - http_request:
       name: bilibili-settings
       match: '^https?:\/\/app\.bili(bili\.com|api\.(net|com))\/bilibiliEx\/'
-      script_url: https://raw.githubusercontent.com/nekosayax/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/settings-dev.js
+      script_url: https://raw.githubusercontent.com/Momentai77/bilibiliEx/1c36b035dab0818056b752bf9ec840585632d1e0/scripts/egern/settings-dev.js
       timeout: 30
       body_required: true
       max_size: 0

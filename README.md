@@ -29,9 +29,9 @@ Last updated: 2026-12-30
 
 ## 安装链接
 
-- Surge：https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule
-- Egern：https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.yaml
-- Loon：https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.lpx
+- Surge：https://raw.githubusercontent.com/Momentai77/bilibiliEx/main/bilibiliEx.sgmodule
+- Egern：https://raw.githubusercontent.com/Momentai77/bilibiliEx/main/bilibiliEx.yaml
+- Loon：https://raw.githubusercontent.com/Momentai77/bilibiliEx/main/bilibiliEx.lpx
 
 ## 致谢
 
